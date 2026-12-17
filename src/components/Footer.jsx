@@ -7,7 +7,7 @@ export default function Footer() {
         <a href="https://github.com/jadeetad" target="_blank" rel="noreferrer">
           GitHub
         </a>
-        <a href="https://www.linkedin.com/in/jade-etaduovie-95445231b" target="_blank" rel="noreferrer">
+        <a href="https://www.linkedin.com/in/kevwe-etaduovie-499003457?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noreferrer">
           LinkedIn
         </a>
       </div>
