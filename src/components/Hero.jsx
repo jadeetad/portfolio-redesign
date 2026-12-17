@@ -4,9 +4,25 @@ export default function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-img">
-        <div className="frame">
-          <span className="frame-tag">ID / JE-01</span>
-          <img src={heroImg} alt="Oghenekevwe Jade Etaduovie" />
+        <div className="lanyard">
+          <div className="lanyard-strap" aria-hidden="true">
+            <span>JADEETAD · JADEETAD · JADEETAD · JADEETAD</span>
+          </div>
+          <div className="lanyard-clip" aria-hidden="true">
+            <span className="clip-ring" />
+            <span className="clip-hook" />
+          </div>
+          <div className="badge">
+            <span className="badge-slot" aria-hidden="true" />
+            <div className="badge-photo">
+              <img src={heroImg} alt="Oghenekevwe Jade Etaduovie" />
+            </div>
+            <div className="badge-info">
+              <strong>Jade Etaduovie</strong>
+              <span>Software Developer</span>
+              <span className="badge-id">ID / JE-01</span>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -24,7 +40,7 @@ export default function Hero() {
           </a>
           <span className="sep">/</span>
           <a
-            href="https://www.linkedin.com/in/jade-etaduovie-95445231b"
+            href="https://www.linkedin.com/in/kevwe-etaduovie-499003457?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
             target="_blank"
             rel="noreferrer"
           >
